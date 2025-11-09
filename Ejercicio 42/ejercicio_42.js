@@ -1,0 +1,1 @@
+es local solo se queda en la funcion la podrias mostrar en pantalla pero solo existe en la funcion

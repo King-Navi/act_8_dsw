@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="ejercicio_55.js"></script>
+
+</head>
+
+<body>
+    <h1 align="center">JUEGO APUESTAS</h1>
+
+    <form name="game">
+        <div align="center">
+            Dinero: <input type="text" name="dinero" size="5" readonly> &nbsp;&nbsp;
+            Número del dado: <input type="text" name="dado" size="5" readonly><br><br>
+
+            Introduzca un número del 1 al 6:
+            <input type="text" name="num" size="5">
+
+            Introduzca su apuesta:
+            <input type="text" name="apuesta" size="5"><br><br>
+
+            <input type="button" name="play" value="Jugar" onclick="calc()">
+            <input type="button" name="start" value="Start" onclick="inic()"><br><br>
+
+            Resultado:
+            <input type="text" name="res" size="15" readonly>
+        </div>
+    </form>
+</body>
+
+</html>
